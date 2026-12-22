@@ -1,16 +1,15 @@
-## Hi there 👋
+# Hi, I'm Carlos Daniel 👋
+Systems Analysis and Development student from Minas Gerais, Brazil, building full-stack web apps.
 
-<!--
-**CarlosdaniDev/CarlosdaniDev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## What I work with
+JavaScript · TypeScript · React · Angular · Node.js · Express · Prisma · MongoDB
 
-Here are some ideas to get you started:
+## Featured projects
+- **Clash City BR**: full-stack app for a real Clash of Clans community (Node.js API + web app)
+- **Brasa Nobre**: burger restaurant site built with Angular
+- **Pomodoro PWA**: study timer with XP levels and weekly history
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Looking for
+Internship and junior full-stack roles (remote friendly).
+
+📫 LinkedIn: https://www.linkedin.com/in/carlos-daniel-5b49b11b2
